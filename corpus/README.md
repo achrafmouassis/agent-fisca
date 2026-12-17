@@ -23,6 +23,16 @@ The manifest ([manifest.json](manifest.json)) tracks official Moroccan legal, ta
   python -m app.ingest --id code-commerce-15-95 --file code-commerce-15-95=/path/to/code-commerce.pdf
   ```
 
+## Railway corpus export
+
+[`fiscalai-corpus-railway.sql.gz`](fiscalai-corpus-railway.sql.gz) contains the nine indexed documents listed above, with 9,917 excerpts and their precomputed embeddings. It is a data-only export of the two corpus tables. Apply Alembic migrations to the target database first. Stop any background ingestion targeting that database before restoring. The transaction refuses to populate the database if either corpus table already contains data.
+
+After transferring the archive to `/tmp/fiscalai-corpus-railway.sql.gz` on the Railway PostgreSQL service, run this in its Bash console:
+
+```bash
+gzip -t /tmp/fiscalai-corpus-railway.sql.gz && (set -o pipefail; gzip -dc /tmp/fiscalai-corpus-railway.sql.gz | psql -U postgres -d railway -X -v ON_ERROR_STOP=1)
+```
+
 ## Date and provenance rules
 
 The `edition_year` is an **edition or circular year**, not a blanket effective date. Document-level effective date fields remain `null` because individual provisions have distinct commencement dates. Publication date is never treated as an effective date.
