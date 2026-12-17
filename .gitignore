@@ -12,3 +12,5 @@ out/
 *.tsbuildinfo
 *.log
 .DS_Store
+corpus/cache/
+.cache/

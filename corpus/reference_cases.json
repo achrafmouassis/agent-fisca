@@ -1,0 +1,148 @@
+{
+  "scope": "The complete CGI 2026 and selected Circular 735 pages imported by corpus/manifest.json; demo mode checks retrieval and extractive text, not Gemini reasoning.",
+  "cases": [
+    {
+      "id": "cgi_scope_2026",
+      "question": "En 2026, à quelles opérations la TVA s’applique-t-elle selon l’article 87 ?",
+      "year": 2026,
+      "expected_status": "answer",
+      "expected_answer": "The selected extract states that VAT applies to industrial, commercial, artisanal and liberal-profession operations in Morocco, and to imports.",
+      "expected_phrase": "opérations de nature industrielle",
+      "expected_article": "Article 87",
+      "expected_page": 143,
+      "source_id": "cgi-2026-full"
+    },
+    {
+      "id": "cgi_rates_2026",
+      "question": "En 2026, quels taux de TVA figurent à l’article 99 ?",
+      "year": 2026,
+      "expected_status": "answer",
+      "expected_answer": "Article 99 lists a 20% rate and a 10% rate for specified categories; the applicable rate for a particular transaction still depends on its classification.",
+      "expected_phrase": "20 %",
+      "expected_article": "Article 99",
+      "expected_page": 178,
+      "source_id": "cgi-2026-full"
+    },
+    {
+      "id": "is_profit_2026",
+      "question": "Quel taux d'IS pour un bénéfice net de 2 millions de dirhams en 2026 ?",
+      "year": 2026,
+      "expected_status": "answer",
+      "expected_answer": "For an ordinary company, the 2026 general rate is 20% when taxable net profit is above MAD 1 million and below MAD 100 million; company category and transitional rules matter.",
+      "expected_phrase": "20%",
+      "expected_article": "Article 19",
+      "expected_page": 49,
+      "source_id": "cgi-2026-full"
+    },
+    {
+      "id": "is_turnover_ambiguous",
+      "question": "Quel taux d'IS si mon chiffre d'affaires dépasse 1 million de dirhams en 2026 ?",
+      "year": 2026,
+      "expected_status": "needs_clarification",
+      "expected_answer": "Turnover alone does not identify the corporate income tax rate; ask for taxable net profit and company activity.",
+      "expected_phrase": null,
+      "expected_article": null,
+      "expected_page": null,
+      "source_id": null
+    },
+    {
+      "id": "ir_brackets_2026",
+      "question": "En 2026, quel barème de l'IR figure à l'article 73 du CGI ?",
+      "year": 2026,
+      "expected_status": "answer",
+      "expected_answer": "Article 73 lists progressive income tax brackets from an exempt first bracket through a 37% upper bracket.",
+      "expected_phrase": "40 000 dirhams",
+      "expected_article": "Article 73",
+      "expected_page": 118,
+      "source_id": "cgi-2026-full"
+    },
+    {
+      "id": "registration_duties_2026",
+      "question": "En 2026, quels taux de droits d'enregistrement figurent à l'article 133 ?",
+      "year": 2026,
+      "expected_status": "answer",
+      "expected_answer": "Article 133 lists proportional registration duty rates, including a 6% category; the applicable rate depends on the type of act.",
+      "expected_phrase": "6%",
+      "expected_article": "Article 133",
+      "expected_page": 246,
+      "source_id": "cgi-2026-full"
+    },
+    {
+      "id": "school_supplies_2024",
+      "question": "En 2024, que prévoit la note circulaire 735 pour la TVA des fournitures scolaires ?",
+      "year": 2024,
+      "expected_status": "answer",
+      "expected_answer": "The circular discusses an exemption for school supplies and the products and materials used in their composition, with conditions in the cited passage.",
+      "expected_phrase": "exonération des fournitures scolaires",
+      "expected_article": null,
+      "expected_page": 8,
+      "source_id": "note-735-2024-tva"
+    },
+    {
+      "id": "uncovered_2025",
+      "question": "En 2025, quel taux de TVA s’applique aux fournitures scolaires ?",
+      "year": 2025,
+      "expected_status": "insufficient_sources",
+      "expected_answer": "No 2025 edition is imported; a 2024 circular must not be treated as a blanket 2025 effective rule.",
+      "expected_phrase": null,
+      "expected_article": null,
+      "expected_page": null,
+      "source_id": null
+    },
+    {
+      "id": "ambiguous_rate",
+      "question": "Quel est le taux de TVA ?",
+      "year": null,
+      "expected_status": "needs_clarification",
+      "expected_answer": "Ask for at least the year and the product or operation.",
+      "expected_phrase": null,
+      "expected_article": null,
+      "expected_page": null,
+      "source_id": null
+    },
+    {
+      "id": "not_covered_product",
+      "question": "Quel est le taux de TVA sur les chats en 2026 ?",
+      "year": 2026,
+      "expected_status": "insufficient_sources",
+      "expected_answer": "The selected corpus does not support a claim about this product.",
+      "expected_phrase": null,
+      "expected_article": null,
+      "expected_page": null,
+      "source_id": null
+    },
+    {
+      "id": "article_122_identification",
+      "question": "c’est quoi l’article 122 ?",
+      "year": 2026,
+      "expected_status": "answer",
+      "expected_answer": "Article 122 of the CGI covers VAT liquidation, contraventions, and customs-jurisdiction enforcement.",
+      "expected_phrase": "Article 122.- Liquidation",
+      "expected_article": "Article 122",
+      "expected_page": 206,
+      "source_id": "cgi-2026-full"
+    },
+    {
+      "id": "law_122_ambiguous",
+      "question": "c’est quoi la loi 122 ?",
+      "year": null,
+      "expected_status": "needs_clarification",
+      "expected_answer": "Ambiguous law reference: ask for full number, title, year, or domain and do not equate with CGI Article 122.",
+      "expected_phrase": null,
+      "expected_article": null,
+      "expected_page": null,
+      "source_id": null
+    },
+    {
+      "id": "law_17_88_absent",
+      "question": "c’est quoi la loi 17-88 ?",
+      "year": null,
+      "expected_status": "insufficient_sources",
+      "expected_answer": "Law 17-88 is not a Moroccan tax law in the indexed corpus; abstain with a clear explanation.",
+      "expected_phrase": null,
+      "expected_article": null,
+      "expected_page": null,
+      "source_id": null
+    }
+  ]
+}
